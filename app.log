@@ -1,0 +1,621 @@
+2026-04-28 16:09:23 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Базовий' успішно синхронізовано з базою даних.
+2026-04-28 16:09:23 [main] INFO  c.m.repository.TariffRepository - Завантажено 1 тарифів з бази даних.
+2026-04-28 16:09:23 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Базовий' успішно синхронізовано з базою даних.
+2026-04-28 16:09:23 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Old Name' успішно синхронізовано з базою даних.
+2026-04-28 16:09:23 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф ID=UPDATE-ID успішно оновлено.
+2026-04-28 16:09:24 [main] WARN  c.m.repository.TariffRepository - SQL: Тариф ID=UPDATE-ID та його клієнти видалені.
+2026-04-28 16:09:24 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Базовий' успішно синхронізовано з базою даних.
+2026-04-28 16:09:24 [main] WARN  c.m.repository.TariffRepository - SQL: Тариф ID=T1 та його клієнти видалені.
+2026-04-28 16:09:24 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Базовий' успішно синхронізовано з базою даних.
+2026-04-28 16:09:24 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Тариф A' успішно синхронізовано з базою даних.
+2026-04-28 16:09:24 [main] INFO  c.m.repository.ClientRepository - SQL: Клієнт 'Іван' успішно збережений/оновлений.
+2026-04-28 16:09:24 [main] WARN  c.m.repository.ClientRepository - SQL: Клієнт ID=9cc35cfe-a0b2-41f0-86d9-bf023fe58e9c видалений.
+2026-04-28 16:09:24 [main] INFO  c.m.repository.ClientRepository - Завантажено 0 клієнтів.
+2026-04-28 16:09:25 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Тариф A' успішно синхронізовано з базою даних.
+2026-04-28 16:09:25 [main] INFO  c.m.repository.ClientRepository - SQL: Клієнт 'Іван' успішно збережений/оновлений.
+2026-04-28 16:09:25 [main] INFO  c.m.repository.ClientRepository - Завантажено 1 клієнтів.
+2026-04-28 16:09:25 [main] INFO  c.m.repository.ClientRepository - Завантажено 1 клієнтів.
+2026-04-28 16:22:08 [main] ERROR c.mobilecompany.util.DatabaseHandler - Критичний збій бази даних! Відправка сповіщення...
+2026-04-28 16:22:08 [main] INFO  com.mobilecompany.util.EmailUtil - Email-сповіщення про помилку сформовано для відправки адміністратору.
+2026-04-28 16:22:08 [main] ERROR c.mobilecompany.util.DatabaseHandler - Критичний збій бази даних! Відправка сповіщення...
+2026-04-28 16:22:08 [main] INFO  com.mobilecompany.util.EmailUtil - Email-сповіщення про помилку сформовано для відправки адміністратору.
+2026-04-28 16:22:08 [main] ERROR c.mobilecompany.util.DatabaseHandler - Критичний збій бази даних! Відправка сповіщення...
+2026-04-28 16:22:08 [main] INFO  com.mobilecompany.util.EmailUtil - Email-сповіщення про помилку сформовано для відправки адміністратору.
+2026-04-28 16:22:08 [main] ERROR c.mobilecompany.util.DatabaseHandler - Критичний збій бази даних! Відправка сповіщення...
+2026-04-28 16:22:08 [main] INFO  com.mobilecompany.util.EmailUtil - Email-сповіщення про помилку сформовано для відправки адміністратору.
+2026-04-28 16:22:08 [main] ERROR c.mobilecompany.util.DatabaseHandler - Критичний збій бази даних! Відправка сповіщення...
+2026-04-28 16:22:08 [main] INFO  com.mobilecompany.util.EmailUtil - Email-сповіщення про помилку сформовано для відправки адміністратору.
+2026-04-28 16:22:08 [main] ERROR c.mobilecompany.util.DatabaseHandler - Критичний збій бази даних! Відправка сповіщення...
+2026-04-28 16:22:08 [main] INFO  com.mobilecompany.util.EmailUtil - Email-сповіщення про помилку сформовано для відправки адміністратору.
+2026-04-28 16:22:08 [main] ERROR c.mobilecompany.util.DatabaseHandler - Критичний збій бази даних! Відправка сповіщення...
+2026-04-28 16:22:08 [main] INFO  com.mobilecompany.util.EmailUtil - Email-сповіщення про помилку сформовано для відправки адміністратору.
+2026-04-28 16:23:17 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Базовий' успішно синхронізовано з базою даних.
+2026-04-28 16:23:17 [main] INFO  c.m.repository.TariffRepository - Завантажено 1 тарифів з бази даних.
+2026-04-28 16:23:18 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Базовий' успішно синхронізовано з базою даних.
+2026-04-28 16:23:18 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Old Name' успішно синхронізовано з базою даних.
+2026-04-28 16:23:18 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф ID=UPDATE-ID успішно оновлено.
+2026-04-28 16:23:18 [main] WARN  c.m.repository.TariffRepository - SQL: Тариф ID=UPDATE-ID та його клієнти видалені.
+2026-04-28 16:23:18 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Базовий' успішно синхронізовано з базою даних.
+2026-04-28 16:23:18 [main] WARN  c.m.repository.TariffRepository - SQL: Тариф ID=T1 та його клієнти видалені.
+2026-04-28 16:23:18 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Базовий' успішно синхронізовано з базою даних.
+2026-04-28 16:23:19 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Тариф A' успішно синхронізовано з базою даних.
+2026-04-28 16:23:19 [main] INFO  c.m.repository.ClientRepository - SQL: Клієнт 'Іван' успішно збережений/оновлений.
+2026-04-28 16:23:19 [main] WARN  c.m.repository.ClientRepository - SQL: Клієнт ID=074948c9-b966-435a-adc5-c4939837433e видалений.
+2026-04-28 16:23:19 [main] INFO  c.m.repository.ClientRepository - Завантажено 0 клієнтів.
+2026-04-28 16:23:19 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Тариф A' успішно синхронізовано з базою даних.
+2026-04-28 16:23:19 [main] INFO  c.m.repository.ClientRepository - SQL: Клієнт 'Іван' успішно збережений/оновлений.
+2026-04-28 16:23:19 [main] INFO  c.m.repository.ClientRepository - Завантажено 1 клієнтів.
+2026-04-28 16:23:19 [main] INFO  c.m.repository.ClientRepository - Завантажено 1 клієнтів.
+2026-04-28 16:26:56 [main] ERROR c.mobilecompany.util.DatabaseHandler - Критичний збій бази даних! Відправка сповіщення...
+2026-04-28 16:26:56 [main] INFO  com.mobilecompany.util.EmailUtil - Email-сповіщення про помилку сформовано для відправки адміністратору.
+2026-04-28 16:26:56 [main] ERROR c.mobilecompany.util.DatabaseHandler - Критичний збій бази даних! Відправка сповіщення...
+2026-04-28 16:26:56 [main] INFO  com.mobilecompany.util.EmailUtil - Email-сповіщення про помилку сформовано для відправки адміністратору.
+2026-04-28 16:26:56 [main] ERROR c.mobilecompany.util.DatabaseHandler - Критичний збій бази даних! Відправка сповіщення...
+2026-04-28 16:26:56 [main] INFO  com.mobilecompany.util.EmailUtil - Email-сповіщення про помилку сформовано для відправки адміністратору.
+2026-04-28 16:26:56 [main] ERROR c.mobilecompany.util.DatabaseHandler - Критичний збій бази даних! Відправка сповіщення...
+2026-04-28 16:26:56 [main] INFO  com.mobilecompany.util.EmailUtil - Email-сповіщення про помилку сформовано для відправки адміністратору.
+2026-04-28 16:26:56 [main] ERROR c.mobilecompany.util.DatabaseHandler - Критичний збій бази даних! Відправка сповіщення...
+2026-04-28 16:26:56 [main] INFO  com.mobilecompany.util.EmailUtil - Email-сповіщення про помилку сформовано для відправки адміністратору.
+2026-04-28 16:26:56 [main] ERROR c.mobilecompany.util.DatabaseHandler - Критичний збій бази даних! Відправка сповіщення...
+2026-04-28 16:26:56 [main] INFO  com.mobilecompany.util.EmailUtil - Email-сповіщення про помилку сформовано для відправки адміністратору.
+2026-04-28 16:26:56 [main] ERROR c.mobilecompany.util.DatabaseHandler - Критичний збій бази даних! Відправка сповіщення...
+2026-04-28 16:26:56 [main] INFO  com.mobilecompany.util.EmailUtil - Email-сповіщення про помилку сформовано для відправки адміністратору.
+2026-04-28 16:30:26 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Базовий' успішно синхронізовано з базою даних.
+2026-04-28 16:30:27 [main] INFO  c.m.repository.TariffRepository - Завантажено 1 тарифів з бази даних.
+2026-04-28 16:30:27 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Базовий' успішно синхронізовано з базою даних.
+2026-04-28 16:30:27 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Old Name' успішно синхронізовано з базою даних.
+2026-04-28 16:30:27 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф ID=UPDATE-ID успішно оновлено.
+2026-04-28 16:30:27 [main] WARN  c.m.repository.TariffRepository - SQL: Тариф ID=UPDATE-ID та його клієнти видалені.
+2026-04-28 16:30:27 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Базовий' успішно синхронізовано з базою даних.
+2026-04-28 16:30:27 [main] WARN  c.m.repository.TariffRepository - SQL: Тариф ID=T1 та його клієнти видалені.
+2026-04-28 16:30:27 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Базовий' успішно синхронізовано з базою даних.
+2026-04-28 16:30:27 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Тариф A' успішно синхронізовано з базою даних.
+2026-04-28 16:30:28 [main] INFO  c.m.repository.ClientRepository - SQL: Клієнт 'Іван' успішно збережений/оновлений.
+2026-04-28 16:30:28 [main] WARN  c.m.repository.ClientRepository - SQL: Клієнт ID=b7dfbc6b-0e7e-4fb2-881c-285882d132cf видалений.
+2026-04-28 16:30:28 [main] INFO  c.m.repository.ClientRepository - Завантажено 0 клієнтів.
+2026-04-28 16:30:28 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Тариф A' успішно синхронізовано з базою даних.
+2026-04-28 16:30:28 [main] INFO  c.m.repository.ClientRepository - SQL: Клієнт 'Іван' успішно збережений/оновлений.
+2026-04-28 16:30:28 [main] INFO  c.m.repository.ClientRepository - Завантажено 1 клієнтів.
+2026-04-28 16:30:28 [main] INFO  c.m.repository.ClientRepository - Завантажено 1 клієнтів.
+2026-04-28 16:31:02 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Запуск інтерфейсу користувача...
+2026-04-28 16:31:02 [JavaFX Application Thread] ERROR c.mobilecompany.util.DatabaseHandler - Критичний збій бази даних! Відправка сповіщення...
+2026-04-28 16:31:02 [JavaFX Application Thread] INFO  com.mobilecompany.util.EmailUtil - Email-сповіщення про помилку сформовано для відправки адміністратору.
+2026-04-28 16:31:02 [JavaFX Application Thread] ERROR c.m.repository.TariffRepository - Помилка при завантаженні списку тарифів: Помилка БД
+2026-04-28 16:31:54 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Спроба додавання нового тарифу...
+2026-04-28 16:31:54 [JavaFX Application Thread] ERROR c.mobilecompany.gui.MainController - Критична помилка при додаванні тарифу: empty String
+2026-04-28 16:32:23 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Спроба додавання нового тарифу...
+2026-04-28 16:32:23 [JavaFX Application Thread] ERROR c.mobilecompany.gui.MainController - Критична помилка при додаванні тарифу: empty String
+2026-04-28 16:32:25 [JavaFX Application Thread] WARN  c.mobilecompany.gui.MainController - Спроба редагування без вибору тарифу.
+2026-04-28 16:36:05 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Запуск інтерфейсу користувача...
+2026-04-28 16:36:06 [JavaFX Application Thread] ERROR c.mobilecompany.util.DatabaseHandler - Критичний збій бази даних! Відправка сповіщення...
+2026-04-28 16:36:06 [JavaFX Application Thread] INFO  com.mobilecompany.util.EmailUtil - Відправка листа через SMTP...
+2026-04-28 16:36:12 [JavaFX Application Thread] ERROR com.mobilecompany.util.EmailUtil - ПОМИЛКА ВІДПРАВКИ: Invalid Addresses
+2026-04-28 16:36:12 [JavaFX Application Thread] ERROR c.m.repository.TariffRepository - Помилка при завантаженні списку тарифів: Помилка БД
+2026-04-28 16:36:51 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Спроба додавання нового тарифу...
+2026-04-28 16:36:51 [JavaFX Application Thread] ERROR c.mobilecompany.gui.MainController - Критична помилка при додаванні тарифу: empty String
+2026-04-28 16:36:54 [JavaFX Application Thread] WARN  c.mobilecompany.gui.MainController - Спроба редагування без вибору тарифу.
+2026-04-28 16:37:14 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Спроба додавання нового тарифу...
+2026-04-28 16:37:14 [JavaFX Application Thread] ERROR c.mobilecompany.gui.MainController - Критична помилка при додаванні тарифу: empty String
+2026-04-28 16:41:48 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Запуск інтерфейсу користувача...
+2026-04-28 16:41:49 [JavaFX Application Thread] ERROR c.mobilecompany.util.DatabaseHandler - Критичний збій бази даних! Відправка сповіщення...
+2026-04-28 16:41:49 [JavaFX Application Thread] INFO  com.mobilecompany.util.EmailUtil - Відправка листа через SMTP...
+2026-04-28 16:41:50 [JavaFX Application Thread] ERROR com.mobilecompany.util.EmailUtil - ПОМИЛКА ВІДПРАВКИ: Invalid Addresses
+2026-04-28 16:41:50 [JavaFX Application Thread] ERROR c.m.repository.TariffRepository - Помилка при завантаженні списку тарифів: Помилка БД
+2026-04-28 16:42:05 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Спроба додавання нового тарифу...
+2026-04-28 16:42:05 [JavaFX Application Thread] ERROR c.mobilecompany.gui.MainController - Критична помилка при додаванні тарифу: empty String
+2026-04-28 16:42:08 [JavaFX Application Thread] WARN  c.mobilecompany.gui.MainController - Спроба редагування без вибору тарифу.
+2026-04-28 16:44:41 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Запуск інтерфейсу користувача...
+2026-04-28 16:44:41 [JavaFX Application Thread] ERROR c.mobilecompany.util.DatabaseHandler - Критичний збій бази даних! Відправка сповіщення...
+2026-04-28 16:44:41 [JavaFX Application Thread] INFO  com.mobilecompany.util.EmailUtil - Відправка листа через SMTP...
+2026-04-28 16:44:43 [JavaFX Application Thread] INFO  com.mobilecompany.util.EmailUtil - ЛИСТ УСПІШНО ВІДПРАВЛЕНО!
+2026-04-28 16:44:43 [JavaFX Application Thread] ERROR c.m.repository.TariffRepository - Помилка при завантаженні списку тарифів: Помилка БД
+2026-04-28 16:44:45 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Спроба додавання нового тарифу...
+2026-04-28 16:44:45 [JavaFX Application Thread] ERROR c.mobilecompany.gui.MainController - Критична помилка при додаванні тарифу: empty String
+2026-04-28 16:45:35 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Запуск інтерфейсу користувача...
+2026-04-28 16:45:36 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 1 тарифів з бази даних.
+2026-04-28 16:45:42 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 1 тарифів з бази даних.
+2026-04-28 16:45:43 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 1 тарифів з бази даних.
+2026-04-28 16:45:43 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 1 тарифів з бази даних.
+2026-04-28 16:45:43 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 1 тарифів з бази даних.
+2026-04-28 16:45:43 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 1 тарифів з бази даних.
+2026-04-28 16:45:43 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 1 тарифів з бази даних.
+2026-04-28 16:45:44 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 1 тарифів з бази даних.
+2026-04-28 16:45:44 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 1 тарифів з бази даних.
+2026-04-28 16:45:44 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 1 тарифів з бази даних.
+2026-04-28 16:46:27 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Спроба додавання нового тарифу...
+2026-04-28 16:46:27 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Smarties' успішно синхронізовано з базою даних.
+2026-04-28 16:46:27 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Новий тариф успішно додано: Smarties
+2026-04-28 16:46:27 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 2 тарифів з бази даних.
+2026-04-28 16:47:06 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Спроба додавання нового тарифу...
+2026-04-28 16:47:06 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Litay' успішно синхронізовано з базою даних.
+2026-04-28 16:47:06 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Новий тариф успішно додано: Litay
+2026-04-28 16:47:06 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 3 тарифів з бази даних.
+2026-04-28 16:47:28 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Реєстрація клієнта для тарифу 'Litay'
+2026-04-28 16:47:28 [JavaFX Application Thread] INFO  c.m.repository.ClientRepository - SQL: Клієнт 'Nadiia' успішно збережений/оновлений.
+2026-04-28 16:47:28 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Клієнт 'Nadiia' успішно зареєстрований.
+2026-04-28 16:47:28 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 3 тарифів з бази даних.
+2026-04-28 16:47:38 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Редагування тарифу ID=6b96dee0-a8a2-4413-81a8-d56733a67755
+2026-04-28 16:47:39 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - SQL: Тариф ID=6b96dee0-a8a2-4413-81a8-d56733a67755 успішно оновлено.
+2026-04-28 16:47:39 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Зміни збережено для тарифу 'Litay'
+2026-04-28 16:49:30 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Запуск інтерфейсу користувача...
+2026-04-28 16:49:30 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 3 тарифів з бази даних.
+2026-04-30 12:15:52 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Запуск інтерфейсу користувача...
+2026-04-30 12:15:53 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 3 тарифів з бази даних.
+2026-04-30 12:16:13 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Спроба додавання нового тарифу...
+2026-04-30 12:16:13 [JavaFX Application Thread] ERROR c.mobilecompany.gui.MainController - Критична помилка при додаванні тарифу: empty String
+2026-04-30 12:16:21 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Спроба додавання нового тарифу...
+2026-04-30 12:16:21 [JavaFX Application Thread] ERROR c.mobilecompany.gui.MainController - Критична помилка при додаванні тарифу: empty String
+2026-04-30 12:20:07 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Спроба додавання нового тарифу...
+2026-04-30 12:20:07 [JavaFX Application Thread] ERROR c.mobilecompany.gui.MainController - Критична помилка при додаванні тарифу: For input string: "вапмриот"
+2026-04-30 12:20:13 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Реєстрація клієнта для тарифу 'Тариф A'
+2026-04-30 12:20:13 [JavaFX Application Thread] INFO  c.m.repository.ClientRepository - SQL: Клієнт '' успішно збережений/оновлений.
+2026-04-30 12:20:13 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Клієнт '' успішно зареєстрований.
+2026-04-30 12:20:13 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 3 тарифів з бази даних.
+2026-04-30 17:37:14 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Запуск інтерфейсу користувача...
+2026-04-30 17:37:15 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 3 тарифів з бази даних.
+2026-04-30 17:40:18 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Спроба додавання нового тарифу...
+2026-04-30 17:40:18 [JavaFX Application Thread] ERROR c.mobilecompany.gui.MainController - Критична помилка при додаванні тарифу: For input string: "btvfdcs"
+2026-04-30 17:45:43 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Спроба додавання нового тарифу...
+2026-04-30 17:45:43 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Rutm' успішно синхронізовано з базою даних.
+2026-04-30 17:45:43 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Новий тариф успішно додано: Rutm
+2026-04-30 17:45:43 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 4 тарифів з бази даних.
+2026-04-30 17:46:25 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Спроба додавання нового тарифу...
+2026-04-30 17:46:25 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Тариф Б' успішно синхронізовано з базою даних.
+2026-04-30 17:46:25 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Новий тариф успішно додано: Тариф Б
+2026-04-30 17:46:25 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 5 тарифів з бази даних.
+2026-04-30 17:47:06 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Спроба додавання нового тарифу...
+2026-04-30 17:47:06 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Тариф Б' успішно синхронізовано з базою даних.
+2026-04-30 17:47:06 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Новий тариф успішно додано: Тариф Б
+2026-04-30 17:47:06 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 6 тарифів з бази даних.
+2026-04-30 17:47:11 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Реєстрація клієнта для тарифу 'Rutm'
+2026-04-30 17:47:11 [JavaFX Application Thread] INFO  c.m.repository.ClientRepository - SQL: Клієнт 'Іванна' успішно збережений/оновлений.
+2026-04-30 17:47:11 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Клієнт 'Іванна' успішно зареєстрований.
+2026-04-30 17:47:11 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 6 тарифів з бази даних.
+2026-04-30 17:47:47 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Реєстрація клієнта для тарифу 'Тариф Б'
+2026-04-30 17:47:47 [JavaFX Application Thread] INFO  c.m.repository.ClientRepository - SQL: Клієнт 'Олег' успішно збережений/оновлений.
+2026-04-30 17:47:47 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Клієнт 'Олег' успішно зареєстрований.
+2026-04-30 17:47:47 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 6 тарифів з бази даних.
+2026-04-30 17:48:03 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Реєстрація клієнта для тарифу 'Тариф Б'
+2026-04-30 17:48:03 [JavaFX Application Thread] INFO  c.m.repository.ClientRepository - SQL: Клієнт '' успішно збережений/оновлений.
+2026-04-30 17:48:03 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Клієнт '' успішно зареєстрований.
+2026-04-30 17:48:03 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 6 тарифів з бази даних.
+2026-04-30 17:48:40 [JavaFX Application Thread] WARN  c.mobilecompany.gui.MainController - Видалення тарифу ID=9b11b80a-6ba4-4102-a6b9-df241334e99f
+2026-04-30 17:48:41 [JavaFX Application Thread] WARN  c.m.repository.TariffRepository - SQL: Тариф ID=9b11b80a-6ba4-4102-a6b9-df241334e99f та його клієнти видалені.
+2026-04-30 17:48:41 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 5 тарифів з бази даних.
+2026-04-30 17:49:22 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Реєстрація клієнта для тарифу 'Тариф Б'
+2026-04-30 17:49:22 [JavaFX Application Thread] INFO  c.m.repository.ClientRepository - SQL: Клієнт 'Розалінда' успішно збережений/оновлений.
+2026-04-30 17:49:22 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Клієнт 'Розалінда' успішно зареєстрований.
+2026-04-30 17:49:22 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 5 тарифів з бази даних.
+2026-04-30 17:49:54 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Реєстрація клієнта для тарифу 'Тариф Б'
+2026-04-30 17:49:54 [JavaFX Application Thread] INFO  c.m.repository.ClientRepository - SQL: Клієнт 'Susa' успішно збережений/оновлений.
+2026-04-30 17:49:54 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Клієнт 'Susa' успішно зареєстрований.
+2026-04-30 17:49:54 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 5 тарифів з бази даних.
+2026-04-30 17:50:33 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Спроба додавання нового тарифу...
+2026-04-30 17:50:33 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Мрія' успішно синхронізовано з базою даних.
+2026-04-30 17:50:33 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Новий тариф успішно додано: Мрія
+2026-04-30 17:50:33 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 6 тарифів з бази даних.
+2026-04-30 17:50:50 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Редагування тарифу ID=TA
+2026-04-30 17:50:50 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - SQL: Тариф ID=TA успішно оновлено.
+2026-04-30 17:50:50 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Зміни збережено для тарифу 'Тариф A'
+2026-04-30 17:50:58 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Редагування тарифу ID=TA
+2026-04-30 17:50:58 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - SQL: Тариф ID=TA успішно оновлено.
+2026-04-30 17:50:58 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Зміни збережено для тарифу 'Тариф A'
+2026-04-30 17:51:18 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Редагування тарифу ID=9ff95c24-333f-4d74-8d30-252abd2dcbbf
+2026-04-30 17:51:18 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - SQL: Тариф ID=9ff95c24-333f-4d74-8d30-252abd2dcbbf успішно оновлено.
+2026-04-30 17:51:18 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Зміни збережено для тарифу 'Мрія'
+2026-04-30 17:51:37 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Виконання пошуку тарифів за фільтрами.
+2026-04-30 17:51:37 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Фільтрація завершена. Відображено 4 результатів.
+2026-04-30 17:51:39 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 6 тарифів з бази даних.
+2026-04-30 17:51:51 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Виконання пошуку тарифів за фільтрами.
+2026-04-30 17:51:51 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Фільтрація завершена. Відображено 2 результатів.
+2026-04-30 17:51:57 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 6 тарифів з бази даних.
+2026-04-30 19:35:29 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Редагування тарифу ID=ab0039af-3a86-42ec-b0d4-408b1aa6987d
+2026-04-30 19:35:29 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - SQL: Тариф ID=ab0039af-3a86-42ec-b0d4-408b1aa6987d успішно оновлено.
+2026-04-30 19:35:29 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Зміни збережено для тарифу 'Rutmu'
+2026-04-30 19:37:28 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Редагування тарифу ID=ab0039af-3a86-42ec-b0d4-408b1aa6987d
+2026-04-30 19:37:29 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - SQL: Тариф ID=ab0039af-3a86-42ec-b0d4-408b1aa6987d успішно оновлено.
+2026-04-30 19:37:29 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Зміни збережено для тарифу 'Rutm'
+2026-04-30 19:49:04 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Виконання пошуку тарифів за фільтрами.
+2026-04-30 19:49:04 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Фільтрація завершена. Відображено 3 результатів.
+2026-04-30 19:49:07 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 6 тарифів з бази даних.
+2026-04-30 19:49:12 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Виконання пошуку тарифів за фільтрами.
+2026-04-30 19:49:12 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Фільтрація завершена. Відображено 2 результатів.
+2026-04-30 19:49:18 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Виконання пошуку тарифів за фільтрами.
+2026-04-30 19:49:18 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Фільтрація завершена. Відображено 5 результатів.
+2026-04-30 19:49:20 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 6 тарифів з бази даних.
+2026-04-30 19:52:05 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Спроба додавання нового тарифу...
+2026-04-30 19:52:05 [JavaFX Application Thread] ERROR c.mobilecompany.gui.MainController - Критична помилка при додаванні тарифу: empty String
+2026-04-30 19:52:29 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Спроба додавання нового тарифу...
+2026-04-30 19:52:29 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Небо' успішно синхронізовано з базою даних.
+2026-04-30 19:52:29 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Новий тариф успішно додано: Небо
+2026-04-30 19:52:29 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 7 тарифів з бази даних.
+2026-04-30 19:52:55 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Реєстрація клієнта для тарифу 'Litay'
+2026-04-30 19:52:55 [JavaFX Application Thread] INFO  c.m.repository.ClientRepository - SQL: Клієнт 'Надія' успішно збережений/оновлений.
+2026-04-30 19:52:55 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Клієнт 'Надія' успішно зареєстрований.
+2026-04-30 19:52:55 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 7 тарифів з бази даних.
+2026-04-30 19:54:51 [JavaFX Application Thread] WARN  c.mobilecompany.gui.MainController - Видалення тарифу ID=6b96dee0-a8a2-4413-81a8-d56733a67755
+2026-04-30 19:54:51 [JavaFX Application Thread] WARN  c.m.repository.TariffRepository - SQL: Тариф ID=6b96dee0-a8a2-4413-81a8-d56733a67755 та його клієнти видалені.
+2026-04-30 19:54:51 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 6 тарифів з бази даних.
+2026-05-04 10:10:22 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Базовий' успішно синхронізовано з базою даних.
+2026-05-04 10:10:22 [main] INFO  c.m.repository.TariffRepository - Завантажено 1 тарифів з бази даних.
+2026-05-04 10:10:22 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Базовий' успішно синхронізовано з базою даних.
+2026-05-04 10:10:22 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Old Name' успішно синхронізовано з базою даних.
+2026-05-04 10:10:22 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф ID=UPDATE-ID успішно оновлено.
+2026-05-04 10:10:23 [main] WARN  c.m.repository.TariffRepository - SQL: Тариф ID=UPDATE-ID та його клієнти видалені.
+2026-05-04 10:10:23 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Базовий' успішно синхронізовано з базою даних.
+2026-05-04 10:10:23 [main] WARN  c.m.repository.TariffRepository - SQL: Тариф ID=T1 та його клієнти видалені.
+2026-05-04 10:10:23 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Базовий' успішно синхронізовано з базою даних.
+2026-05-04 10:10:23 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Тариф A' успішно синхронізовано з базою даних.
+2026-05-04 10:10:23 [main] INFO  c.m.repository.ClientRepository - SQL: Клієнт 'Іван' успішно збережений/оновлений.
+2026-05-04 10:10:23 [main] WARN  c.m.repository.ClientRepository - SQL: Клієнт ID=e5a0c5e5-7f4e-4c47-bd39-8fd645a6045f видалений.
+2026-05-04 10:10:23 [main] INFO  c.m.repository.ClientRepository - Завантажено 0 клієнтів.
+2026-05-04 10:10:24 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Тариф A' успішно синхронізовано з базою даних.
+2026-05-04 10:10:24 [main] INFO  c.m.repository.ClientRepository - SQL: Клієнт 'Іван' успішно збережений/оновлений.
+2026-05-04 10:10:24 [main] INFO  c.m.repository.ClientRepository - Завантажено 1 клієнтів.
+2026-05-04 10:10:24 [main] INFO  c.m.repository.ClientRepository - Завантажено 1 клієнтів.
+2026-05-04 10:14:56 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Базовий' успішно синхронізовано з базою даних.
+2026-05-04 10:14:56 [main] INFO  c.m.repository.TariffRepository - Завантажено 1 тарифів з бази даних.
+2026-05-04 10:14:56 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Базовий' успішно синхронізовано з базою даних.
+2026-05-04 10:14:56 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Old Name' успішно синхронізовано з базою даних.
+2026-05-04 10:14:57 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф ID=UPDATE-ID успішно оновлено.
+2026-05-04 10:14:57 [main] WARN  c.m.repository.TariffRepository - SQL: Тариф ID=UPDATE-ID та його клієнти видалені.
+2026-05-04 10:14:57 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Базовий' успішно синхронізовано з базою даних.
+2026-05-04 10:14:57 [main] WARN  c.m.repository.TariffRepository - SQL: Тариф ID=T1 та його клієнти видалені.
+2026-05-04 10:14:57 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Базовий' успішно синхронізовано з базою даних.
+2026-05-04 10:14:57 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Тариф A' успішно синхронізовано з базою даних.
+2026-05-04 10:14:57 [main] INFO  c.m.repository.ClientRepository - SQL: Клієнт 'Іван' успішно збережений/оновлений.
+2026-05-04 10:14:58 [main] WARN  c.m.repository.ClientRepository - SQL: Клієнт ID=03394292-e89d-47d2-b618-ea9adcc043a3 видалений.
+2026-05-04 10:14:58 [main] INFO  c.m.repository.ClientRepository - Завантажено 0 клієнтів.
+2026-05-04 10:14:58 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Тариф A' успішно синхронізовано з базою даних.
+2026-05-04 10:14:58 [main] INFO  c.m.repository.ClientRepository - SQL: Клієнт 'Іван' успішно збережений/оновлений.
+2026-05-04 10:14:58 [main] INFO  c.m.repository.ClientRepository - Завантажено 1 клієнтів.
+2026-05-04 10:14:58 [main] INFO  c.m.repository.ClientRepository - Завантажено 1 клієнтів.
+2026-05-04 10:42:25 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Базовий' успішно синхронізовано з базою даних.
+2026-05-04 10:42:25 [main] INFO  c.m.repository.TariffRepository - Завантажено 1 тарифів з бази даних.
+2026-05-04 10:42:25 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Базовий' успішно синхронізовано з базою даних.
+2026-05-04 10:42:25 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Old Name' успішно синхронізовано з базою даних.
+2026-05-04 10:42:25 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф ID=UPDATE-ID успішно оновлено.
+2026-05-04 10:42:25 [main] WARN  c.m.repository.TariffRepository - SQL: Тариф ID=UPDATE-ID та його клієнти видалені.
+2026-05-04 10:42:26 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Базовий' успішно синхронізовано з базою даних.
+2026-05-04 10:42:26 [main] WARN  c.m.repository.TariffRepository - SQL: Тариф ID=T1 та його клієнти видалені.
+2026-05-04 10:42:26 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Базовий' успішно синхронізовано з базою даних.
+2026-05-04 10:42:26 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Тариф A' успішно синхронізовано з базою даних.
+2026-05-04 10:42:26 [main] INFO  c.m.repository.ClientRepository - SQL: Клієнт 'Іван' успішно збережений/оновлений.
+2026-05-04 10:42:26 [main] WARN  c.m.repository.ClientRepository - SQL: Клієнт ID=d4b92336-6da3-47da-abd4-6f251bc93533 видалений.
+2026-05-04 10:42:27 [main] INFO  c.m.repository.ClientRepository - Завантажено 0 клієнтів.
+2026-05-04 10:42:27 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Тариф A' успішно синхронізовано з базою даних.
+2026-05-04 10:42:27 [main] INFO  c.m.repository.ClientRepository - SQL: Клієнт 'Іван' успішно збережений/оновлений.
+2026-05-04 10:42:27 [main] INFO  c.m.repository.ClientRepository - Завантажено 1 клієнтів.
+2026-05-04 10:42:27 [main] INFO  c.m.repository.ClientRepository - Завантажено 1 клієнтів.
+2026-05-04 10:46:13 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Базовий' успішно синхронізовано з базою даних.
+2026-05-04 10:46:13 [main] INFO  c.m.repository.TariffRepository - Завантажено 1 тарифів з бази даних.
+2026-05-04 10:46:13 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Базовий' успішно синхронізовано з базою даних.
+2026-05-04 10:46:13 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Old Name' успішно синхронізовано з базою даних.
+2026-05-04 10:46:13 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф ID=UPDATE-ID успішно оновлено.
+2026-05-04 10:46:13 [main] WARN  c.m.repository.TariffRepository - SQL: Тариф ID=UPDATE-ID та його клієнти видалені.
+2026-05-04 10:46:13 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Базовий' успішно синхронізовано з базою даних.
+2026-05-04 10:46:13 [main] WARN  c.m.repository.TariffRepository - SQL: Тариф ID=T1 та його клієнти видалені.
+2026-05-04 10:46:14 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Базовий' успішно синхронізовано з базою даних.
+2026-05-04 10:46:14 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Тариф A' успішно синхронізовано з базою даних.
+2026-05-04 10:46:14 [main] INFO  c.m.repository.ClientRepository - SQL: Клієнт 'Іван' успішно збережений/оновлений.
+2026-05-04 10:46:14 [main] WARN  c.m.repository.ClientRepository - SQL: Клієнт ID=309102a5-7dc9-4161-b7a6-00d3919c53a5 видалений.
+2026-05-04 10:46:14 [main] INFO  c.m.repository.ClientRepository - Завантажено 0 клієнтів.
+2026-05-04 10:46:14 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Тариф A' успішно синхронізовано з базою даних.
+2026-05-04 10:46:14 [main] INFO  c.m.repository.ClientRepository - SQL: Клієнт 'Іван' успішно збережений/оновлений.
+2026-05-04 10:46:14 [main] INFO  c.m.repository.ClientRepository - Завантажено 1 клієнтів.
+2026-05-04 10:46:14 [main] INFO  c.m.repository.ClientRepository - Завантажено 1 клієнтів.
+2026-05-04 10:50:48 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Базовий' успішно синхронізовано з базою даних.
+2026-05-04 10:50:48 [main] INFO  c.m.repository.TariffRepository - Завантажено 1 тарифів з бази даних.
+2026-05-04 10:50:49 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Базовий' успішно синхронізовано з базою даних.
+2026-05-04 10:50:49 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Old Name' успішно синхронізовано з базою даних.
+2026-05-04 10:50:49 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф ID=UPDATE-ID успішно оновлено.
+2026-05-04 10:50:49 [main] WARN  c.m.repository.TariffRepository - SQL: Тариф ID=UPDATE-ID та його клієнти видалені.
+2026-05-04 10:50:49 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Базовий' успішно синхронізовано з базою даних.
+2026-05-04 10:50:49 [main] WARN  c.m.repository.TariffRepository - SQL: Тариф ID=T1 та його клієнти видалені.
+2026-05-04 10:50:49 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Базовий' успішно синхронізовано з базою даних.
+2026-05-04 10:50:50 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Тариф A' успішно синхронізовано з базою даних.
+2026-05-04 10:50:50 [main] INFO  c.m.repository.ClientRepository - SQL: Клієнт 'Іван' успішно збережений/оновлений.
+2026-05-04 10:50:50 [main] WARN  c.m.repository.ClientRepository - SQL: Клієнт ID=e62a8473-5478-4238-905d-f4fa098cf0c2 видалений.
+2026-05-04 10:50:50 [main] INFO  c.m.repository.ClientRepository - Завантажено 0 клієнтів.
+2026-05-04 10:50:50 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Тариф A' успішно синхронізовано з базою даних.
+2026-05-04 10:50:50 [main] INFO  c.m.repository.ClientRepository - SQL: Клієнт 'Іван' успішно збережений/оновлений.
+2026-05-04 10:50:50 [main] INFO  c.m.repository.ClientRepository - Завантажено 1 клієнтів.
+2026-05-04 10:50:50 [main] INFO  c.m.repository.ClientRepository - Завантажено 1 клієнтів.
+2026-05-04 10:51:48 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Запуск інтерфейсу користувача...
+2026-05-04 10:51:49 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 1 тарифів з бази даних.
+2026-05-04 10:51:51 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Запуск інтерфейсу користувача...
+2026-05-04 10:51:52 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 1 тарифів з бази даних.
+2026-05-04 10:51:52 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Базовий' успішно синхронізовано з базою даних.
+2026-05-04 10:51:52 [main] INFO  c.m.repository.TariffRepository - Завантажено 1 тарифів з бази даних.
+2026-05-04 10:51:53 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Базовий' успішно синхронізовано з базою даних.
+2026-05-04 10:51:53 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Old Name' успішно синхронізовано з базою даних.
+2026-05-04 10:51:53 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф ID=UPDATE-ID успішно оновлено.
+2026-05-04 10:51:53 [main] WARN  c.m.repository.TariffRepository - SQL: Тариф ID=UPDATE-ID та його клієнти видалені.
+2026-05-04 10:51:53 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Базовий' успішно синхронізовано з базою даних.
+2026-05-04 10:51:53 [main] WARN  c.m.repository.TariffRepository - SQL: Тариф ID=T1 та його клієнти видалені.
+2026-05-04 10:51:53 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Базовий' успішно синхронізовано з базою даних.
+2026-05-04 10:51:54 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Тариф A' успішно синхронізовано з базою даних.
+2026-05-04 10:51:54 [main] INFO  c.m.repository.ClientRepository - SQL: Клієнт 'Іван' успішно збережений/оновлений.
+2026-05-04 10:51:54 [main] WARN  c.m.repository.ClientRepository - SQL: Клієнт ID=df7ed4e9-6543-4d00-b3a6-1f07778eeb5c видалений.
+2026-05-04 10:51:54 [main] INFO  c.m.repository.ClientRepository - Завантажено 0 клієнтів.
+2026-05-04 10:51:54 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Тариф A' успішно синхронізовано з базою даних.
+2026-05-04 10:51:54 [main] INFO  c.m.repository.ClientRepository - SQL: Клієнт 'Іван' успішно збережений/оновлений.
+2026-05-04 10:51:54 [main] INFO  c.m.repository.ClientRepository - Завантажено 1 клієнтів.
+2026-05-04 10:51:54 [main] INFO  c.m.repository.ClientRepository - Завантажено 1 клієнтів.
+2026-05-04 11:00:38 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Запуск інтерфейсу користувача...
+2026-05-04 11:00:39 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 1 тарифів з бази даних.
+2026-05-04 11:00:42 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Запуск інтерфейсу користувача...
+2026-05-04 11:00:43 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 1 тарифів з бази даних.
+2026-05-04 11:00:43 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Базовий' успішно синхронізовано з базою даних.
+2026-05-04 11:00:43 [main] INFO  c.m.repository.TariffRepository - Завантажено 1 тарифів з бази даних.
+2026-05-04 11:00:44 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Базовий' успішно синхронізовано з базою даних.
+2026-05-04 11:00:44 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Old Name' успішно синхронізовано з базою даних.
+2026-05-04 11:00:44 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф ID=UPDATE-ID успішно оновлено.
+2026-05-04 11:00:44 [main] WARN  c.m.repository.TariffRepository - SQL: Тариф ID=UPDATE-ID та його клієнти видалені.
+2026-05-04 11:00:44 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Базовий' успішно синхронізовано з базою даних.
+2026-05-04 11:00:44 [main] WARN  c.m.repository.TariffRepository - SQL: Тариф ID=T1 та його клієнти видалені.
+2026-05-04 11:00:45 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Базовий' успішно синхронізовано з базою даних.
+2026-05-04 11:00:45 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Тариф A' успішно синхронізовано з базою даних.
+2026-05-04 11:00:45 [main] INFO  c.m.repository.ClientRepository - SQL: Клієнт 'Іван' успішно збережений/оновлений.
+2026-05-04 11:00:45 [main] WARN  c.m.repository.ClientRepository - SQL: Клієнт ID=819e2fd1-acca-4fa7-b568-9df9b23f02ed видалений.
+2026-05-04 11:00:45 [main] INFO  c.m.repository.ClientRepository - Завантажено 0 клієнтів.
+2026-05-04 11:00:45 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Тариф A' успішно синхронізовано з базою даних.
+2026-05-04 11:00:45 [main] INFO  c.m.repository.ClientRepository - SQL: Клієнт 'Іван' успішно збережений/оновлений.
+2026-05-04 11:00:45 [main] INFO  c.m.repository.ClientRepository - Завантажено 1 клієнтів.
+2026-05-04 11:00:45 [main] INFO  c.m.repository.ClientRepository - Завантажено 1 клієнтів.
+2026-05-04 11:02:45 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Запуск інтерфейсу користувача...
+2026-05-04 11:02:47 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 1 тарифів з бази даних.
+2026-05-04 11:02:49 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Запуск інтерфейсу користувача...
+2026-05-04 11:02:49 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 1 тарифів з бази даних.
+2026-05-04 11:02:50 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Базовий' успішно синхронізовано з базою даних.
+2026-05-04 11:02:50 [main] INFO  c.m.repository.TariffRepository - Завантажено 1 тарифів з бази даних.
+2026-05-04 11:02:51 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Базовий' успішно синхронізовано з базою даних.
+2026-05-04 11:02:51 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Old Name' успішно синхронізовано з базою даних.
+2026-05-04 11:02:51 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф ID=UPDATE-ID успішно оновлено.
+2026-05-04 11:02:51 [main] WARN  c.m.repository.TariffRepository - SQL: Тариф ID=UPDATE-ID та його клієнти видалені.
+2026-05-04 11:02:51 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Базовий' успішно синхронізовано з базою даних.
+2026-05-04 11:02:51 [main] WARN  c.m.repository.TariffRepository - SQL: Тариф ID=T1 та його клієнти видалені.
+2026-05-04 11:02:51 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Базовий' успішно синхронізовано з базою даних.
+2026-05-04 11:02:51 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Тариф A' успішно синхронізовано з базою даних.
+2026-05-04 11:02:51 [main] INFO  c.m.repository.ClientRepository - SQL: Клієнт 'Іван' успішно збережений/оновлений.
+2026-05-04 11:02:51 [main] WARN  c.m.repository.ClientRepository - SQL: Клієнт ID=34adefc6-fa48-4f15-a775-da33e705b86f видалений.
+2026-05-04 11:02:51 [main] INFO  c.m.repository.ClientRepository - Завантажено 0 клієнтів.
+2026-05-04 11:02:52 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Тариф A' успішно синхронізовано з базою даних.
+2026-05-04 11:02:52 [main] INFO  c.m.repository.ClientRepository - SQL: Клієнт 'Іван' успішно збережений/оновлений.
+2026-05-04 11:02:52 [main] INFO  c.m.repository.ClientRepository - Завантажено 1 клієнтів.
+2026-05-04 11:02:52 [main] INFO  c.m.repository.ClientRepository - Завантажено 1 клієнтів.
+2026-05-04 11:12:00 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Запуск інтерфейсу користувача...
+2026-05-04 11:12:01 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 1 тарифів з бази даних.
+2026-05-04 11:12:37 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Спроба додавання нового тарифу...
+2026-05-04 11:12:37 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Тариф B' успішно синхронізовано з базою даних.
+2026-05-04 11:12:37 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Новий тариф успішно додано: Тариф B
+2026-05-04 11:12:37 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 2 тарифів з бази даних.
+2026-05-04 11:13:08 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Спроба додавання нового тарифу...
+2026-05-04 11:13:08 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Літай' успішно синхронізовано з базою даних.
+2026-05-04 11:13:08 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Новий тариф успішно додано: Літай
+2026-05-04 11:13:08 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 3 тарифів з бази даних.
+2026-05-04 11:13:44 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Спроба додавання нового тарифу...
+2026-05-04 11:13:44 [JavaFX Application Thread] ERROR c.mobilecompany.gui.MainController - Критична помилка при додаванні тарифу: empty String
+2026-05-04 11:22:29 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Запуск інтерфейсу користувача...
+2026-05-04 11:22:30 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 3 тарифів з бази даних.
+2026-05-04 11:23:09 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Спроба додавання нового тарифу...
+2026-05-04 11:23:09 [JavaFX Application Thread] ERROR c.mobilecompany.gui.MainController - Критична помилка при додаванні тарифу: empty String
+2026-05-04 11:23:57 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Запуск інтерфейсу користувача...
+2026-05-04 11:23:58 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 3 тарифів з бази даних.
+2026-05-04 11:24:06 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Редагування тарифу ID=TA
+2026-05-04 11:24:07 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - SQL: Тариф ID=TA успішно оновлено.
+2026-05-04 11:24:07 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Зміни збережено для тарифу 'Тариф A'
+2026-05-04 11:24:55 [JavaFX Application Thread] INFO  c.m.repository.ClientRepository - SQL: Клієнт 'Nadiia' успішно збережений/оновлений.
+2026-05-04 11:24:55 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Клієнта Nadiia додано до тарифу Тариф A
+2026-05-04 11:24:55 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 3 тарифів з бази даних.
+2026-05-04 11:30:53 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Запуск інтерфейсу користувача...
+2026-05-04 11:30:54 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 3 тарифів з бази даних.
+2026-05-04 11:31:00 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Спроба додавання нового тарифу...
+2026-05-04 11:31:15 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Спроба додавання нового тарифу...
+2026-05-04 11:31:30 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Спроба додавання нового тарифу...
+2026-05-04 11:31:38 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Спроба додавання нового тарифу...
+2026-05-04 11:31:52 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Спроба додавання нового тарифу...
+2026-05-06 17:52:13 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Запуск інтерфейсу користувача...
+2026-05-06 17:52:14 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 3 тарифів з бази даних.
+2026-05-06 17:52:50 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Спроба додавання нового тарифу...
+2026-05-06 17:52:50 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Stars' успішно синхронізовано з базою даних.
+2026-05-06 17:52:50 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Новий тариф успішно додано: Stars
+2026-05-06 17:52:50 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 4 тарифів з бази даних.
+2026-05-06 17:53:15 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Спроба додавання нового тарифу...
+2026-05-06 17:53:15 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Free' успішно синхронізовано з базою даних.
+2026-05-06 17:53:15 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Новий тариф успішно додано: Free
+2026-05-06 17:53:15 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 5 тарифів з бази даних.
+2026-05-06 17:53:52 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Спроба додавання нового тарифу...
+2026-05-06 17:53:52 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Villa' успішно синхронізовано з базою даних.
+2026-05-06 17:53:52 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Новий тариф успішно додано: Villa
+2026-05-06 17:53:52 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 6 тарифів з бази даних.
+2026-05-06 17:54:28 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Спроба додавання нового тарифу...
+2026-05-06 17:54:28 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - SQL: Тариф 'B2B' успішно синхронізовано з базою даних.
+2026-05-06 17:54:28 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Новий тариф успішно додано: B2B
+2026-05-06 17:54:28 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 7 тарифів з бази даних.
+2026-05-06 17:55:11 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Спроба додавання нового тарифу...
+2026-05-06 17:55:11 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - SQL: Тариф 'pRO' успішно синхронізовано з базою даних.
+2026-05-06 17:55:11 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Новий тариф успішно додано: pRO
+2026-05-06 17:55:11 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 8 тарифів з бази даних.
+2026-05-06 17:55:50 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Спроба додавання нового тарифу...
+2026-05-06 17:55:50 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Мрія' успішно синхронізовано з базою даних.
+2026-05-06 17:55:50 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Новий тариф успішно додано: Мрія
+2026-05-06 17:55:50 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 9 тарифів з бази даних.
+2026-05-06 17:56:19 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Спроба додавання нового тарифу...
+2026-05-06 17:56:19 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Перший' успішно синхронізовано з базою даних.
+2026-05-06 17:56:19 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Новий тариф успішно додано: Перший
+2026-05-06 17:56:19 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 10 тарифів з бази даних.
+2026-05-06 17:56:27 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Спроба додавання нового тарифу...
+2026-05-06 17:56:28 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Тариф С' успішно синхронізовано з базою даних.
+2026-05-06 17:56:28 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Новий тариф успішно додано: Тариф С
+2026-05-06 17:56:28 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 11 тарифів з бази даних.
+2026-05-06 17:57:06 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Спроба додавання нового тарифу...
+2026-05-06 17:57:06 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - SQL: Тариф 'StartSpring' успішно синхронізовано з базою даних.
+2026-05-06 17:57:06 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Новий тариф успішно додано: StartSpring
+2026-05-06 17:57:06 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 12 тарифів з бази даних.
+2026-05-06 17:57:37 [JavaFX Application Thread] INFO  c.m.repository.ClientRepository - SQL: Клієнт 'Nadiia' успішно збережений/оновлений.
+2026-05-06 17:57:37 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Клієнта Nadiia додано до тарифу Villa
+2026-05-06 17:57:37 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 12 тарифів з бази даних.
+2026-05-06 17:58:05 [JavaFX Application Thread] INFO  c.m.repository.ClientRepository - SQL: Клієнт 'Ruslana' успішно збережений/оновлений.
+2026-05-06 17:58:05 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Клієнта Ruslana додано до тарифу Villa
+2026-05-06 17:58:05 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 12 тарифів з бази даних.
+2026-05-06 17:58:42 [JavaFX Application Thread] INFO  c.m.repository.ClientRepository - SQL: Клієнт 'Ігор' успішно збережений/оновлений.
+2026-05-06 17:58:42 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Клієнта Ігор додано до тарифу Перший
+2026-05-06 17:58:42 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 12 тарифів з бази даних.
+2026-05-06 17:59:27 [JavaFX Application Thread] INFO  c.m.repository.ClientRepository - SQL: Клієнт 'Шевченко Тарас' успішно збережений/оновлений.
+2026-05-06 17:59:27 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Клієнта Шевченко Тарас додано до тарифу Тариф B
+2026-05-06 17:59:27 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 12 тарифів з бази даних.
+2026-05-06 18:00:34 [JavaFX Application Thread] INFO  c.m.repository.ClientRepository - SQL: Клієнт 'Христина' успішно збережений/оновлений.
+2026-05-06 18:00:34 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Клієнта Христина додано до тарифу StartSpring
+2026-05-06 18:00:34 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 12 тарифів з бази даних.
+2026-05-06 18:01:02 [JavaFX Application Thread] INFO  c.m.repository.ClientRepository - SQL: Клієнт 'Петро' успішно збережений/оновлений.
+2026-05-06 18:01:02 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Клієнта Петро додано до тарифу Villa
+2026-05-06 18:01:02 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 12 тарифів з бази даних.
+2026-05-06 18:01:34 [JavaFX Application Thread] INFO  c.m.repository.ClientRepository - SQL: Клієнт 'Людмила' успішно збережений/оновлений.
+2026-05-06 18:01:34 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Клієнта Людмила додано до тарифу Тариф B
+2026-05-06 18:01:34 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 12 тарифів з бази даних.
+2026-05-06 18:03:46 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Спроба додавання нового тарифу...
+2026-05-06 18:05:58 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Виконання пошуку тарифів за фільтрами.
+2026-05-06 18:05:58 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Фільтрація завершена. Відображено 8 результатів.
+2026-05-06 18:06:05 [JavaFX Application Thread] INFO  c.m.repository.ClientRepository - SQL: Клієнт 'Надія Петляківська' успішно збережений/оновлений.
+2026-05-06 18:06:05 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Клієнта Надія Петляківська додано до тарифу Перший
+2026-05-06 18:06:05 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 12 тарифів з бази даних.
+2026-05-06 18:06:18 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Виконання пошуку тарифів за фільтрами.
+2026-05-06 18:06:18 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Фільтрація завершена. Відображено 8 результатів.
+2026-05-06 18:07:27 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Виконання пошуку тарифів за фільтрами.
+2026-05-06 18:07:27 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Фільтрація завершена. Відображено 7 результатів.
+2026-05-06 18:10:57 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 12 тарифів з бази даних.
+2026-05-06 18:15:32 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Запуск інтерфейсу користувача...
+2026-05-06 18:15:33 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 12 тарифів з бази даних.
+2026-05-06 18:15:35 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Запуск інтерфейсу користувача...
+2026-05-06 18:15:35 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 12 тарифів з бази даних.
+2026-05-06 18:15:36 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Базовий' успішно синхронізовано з базою даних.
+2026-05-06 18:15:36 [main] INFO  c.m.repository.TariffRepository - Завантажено 1 тарифів з бази даних.
+2026-05-06 18:15:36 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Базовий' успішно синхронізовано з базою даних.
+2026-05-06 18:15:36 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Old Name' успішно синхронізовано з базою даних.
+2026-05-06 18:15:36 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф ID=UPDATE-ID успішно оновлено.
+2026-05-06 18:15:36 [main] WARN  c.m.repository.TariffRepository - SQL: Тариф ID=UPDATE-ID та його клієнти видалені.
+2026-05-06 18:15:36 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Базовий' успішно синхронізовано з базою даних.
+2026-05-06 18:15:36 [main] WARN  c.m.repository.TariffRepository - SQL: Тариф ID=T1 та його клієнти видалені.
+2026-05-06 18:15:36 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Базовий' успішно синхронізовано з базою даних.
+2026-05-06 18:15:36 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Тариф A' успішно синхронізовано з базою даних.
+2026-05-06 18:15:36 [main] INFO  c.m.repository.ClientRepository - SQL: Клієнт 'Іван' успішно збережений/оновлений.
+2026-05-06 18:15:36 [main] WARN  c.m.repository.ClientRepository - SQL: Клієнт ID=2af7716f-6436-435f-8940-a3822ecadee4 видалений.
+2026-05-06 18:15:36 [main] INFO  c.m.repository.ClientRepository - Завантажено 0 клієнтів.
+2026-05-06 18:15:37 [main] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Тариф A' успішно синхронізовано з базою даних.
+2026-05-06 18:15:37 [main] INFO  c.m.repository.ClientRepository - SQL: Клієнт 'Іван' успішно збережений/оновлений.
+2026-05-06 18:15:37 [main] INFO  c.m.repository.ClientRepository - Завантажено 1 клієнтів.
+2026-05-06 18:15:37 [main] INFO  c.m.repository.ClientRepository - Завантажено 1 клієнтів.
+2026-05-20 18:11:02 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Запуск інтерфейсу користувача...
+2026-05-20 18:11:04 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 1 тарифів з бази даних.
+2026-05-21 18:36:01 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Запуск інтерфейсу користувача...
+2026-05-21 18:36:02 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 1 тарифів з бази даних.
+2026-05-21 18:37:21 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 1 тарифів з бази даних.
+2026-05-21 18:37:51 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Спроба додавання нового тарифу...
+2026-05-21 18:37:51 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Тариф B' успішно синхронізовано з базою даних.
+2026-05-21 18:37:51 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Новий тариф успішно додано: Тариф B
+2026-05-21 18:37:51 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 2 тарифів з бази даних.
+2026-05-21 18:38:20 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Спроба додавання нового тарифу...
+2026-05-21 18:38:20 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - SQL: Тариф 'LITAY' успішно синхронізовано з базою даних.
+2026-05-21 18:38:20 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Новий тариф успішно додано: LITAY
+2026-05-21 18:38:20 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 3 тарифів з бази даних.
+2026-05-21 18:38:49 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Спроба додавання нового тарифу...
+2026-05-21 18:38:56 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Спроба додавання нового тарифу...
+2026-05-21 18:38:56 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - SQL: Тариф 'мрія' успішно синхронізовано з базою даних.
+2026-05-21 18:38:56 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Новий тариф успішно додано: мрія
+2026-05-21 18:38:56 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 4 тарифів з бази даних.
+2026-05-21 18:39:22 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Спроба додавання нового тарифу...
+2026-05-21 18:39:22 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Тариф C' успішно синхронізовано з базою даних.
+2026-05-21 18:39:22 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Новий тариф успішно додано: Тариф C
+2026-05-21 18:39:22 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 5 тарифів з бази даних.
+2026-05-21 18:39:37 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Спроба додавання нового тарифу...
+2026-05-21 18:39:37 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - SQL: Тариф '1345' успішно синхронізовано з базою даних.
+2026-05-21 18:39:37 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Новий тариф успішно додано: 1345
+2026-05-21 18:39:37 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 6 тарифів з бази даних.
+2026-05-21 18:39:45 [JavaFX Application Thread] WARN  c.mobilecompany.gui.MainController - Видалення тарифу ID=16a64ab9-c44b-4c88-beb4-44e3ba0e3655
+2026-05-21 18:39:46 [JavaFX Application Thread] WARN  c.m.repository.TariffRepository - SQL: Тариф ID=16a64ab9-c44b-4c88-beb4-44e3ba0e3655 та його клієнти видалені.
+2026-05-21 18:39:46 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 5 тарифів з бази даних.
+2026-05-21 18:40:22 [JavaFX Application Thread] INFO  c.m.repository.ClientRepository - SQL: Клієнт 'Nadiia' успішно збережений/оновлений.
+2026-05-21 18:40:22 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Клієнта Nadiia додано до тарифу Тариф C
+2026-05-21 18:40:22 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 5 тарифів з бази даних.
+2026-05-21 18:41:04 [JavaFX Application Thread] INFO  c.m.repository.ClientRepository - SQL: Клієнт 'Mariia' успішно збережений/оновлений.
+2026-05-21 18:41:04 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Клієнта Mariia додано до тарифу Тариф C
+2026-05-21 18:41:04 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 5 тарифів з бази даних.
+2026-05-21 18:41:34 [JavaFX Application Thread] INFO  c.m.repository.ClientRepository - SQL: Клієнт 'Христина_29' успішно збережений/оновлений.
+2026-05-21 18:41:34 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Клієнта Христина_29 додано до тарифу Тариф C
+2026-05-21 18:41:34 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 5 тарифів з бази даних.
+2026-05-21 18:42:16 [JavaFX Application Thread] INFO  c.m.repository.ClientRepository - SQL: Клієнт 'Olesya' успішно збережений/оновлений.
+2026-05-21 18:42:16 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Клієнта Olesya додано до тарифу LITAY
+2026-05-21 18:42:16 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 5 тарифів з бази даних.
+2026-05-21 18:42:44 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Спроба додавання нового тарифу...
+2026-05-21 18:42:44 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Star' успішно синхронізовано з базою даних.
+2026-05-21 18:42:44 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Новий тариф успішно додано: Star
+2026-05-21 18:42:44 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 6 тарифів з бази даних.
+2026-05-21 18:42:52 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Виконання пошуку тарифів за фільтрами.
+2026-05-21 18:42:52 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Фільтрація завершена. Відображено 1 результатів.
+2026-05-21 18:42:56 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Виконання пошуку тарифів за фільтрами.
+2026-05-21 18:42:56 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Фільтрація завершена. Відображено 2 результатів.
+2026-05-21 18:42:59 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Виконання пошуку тарифів за фільтрами.
+2026-05-21 18:42:59 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Фільтрація завершена. Відображено 1 результатів.
+2026-05-21 18:43:09 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Виконання пошуку тарифів за фільтрами.
+2026-05-21 18:43:09 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Фільтрація завершена. Відображено 2 результатів.
+2026-05-21 18:43:11 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 6 тарифів з бази даних.
+2026-05-21 18:43:30 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 6 тарифів з бази даних.
+2026-05-21 18:47:37 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Редагування тарифу ID=1264fdfb-06d6-44a4-988c-55d8f4d3c3b8
+2026-05-21 18:47:37 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - SQL: Тариф ID=1264fdfb-06d6-44a4-988c-55d8f4d3c3b8 успішно оновлено.
+2026-05-21 18:47:37 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Зміни збережено для тарифу 'Stars'
+2026-05-21 18:47:54 [JavaFX Application Thread] INFO  c.m.repository.ClientRepository - SQL: Клієнт 'Nadiia' успішно збережений/оновлений.
+2026-05-21 18:47:54 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Клієнта Nadiia додано до тарифу Stars
+2026-05-21 18:47:54 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 6 тарифів з бази даних.
+2026-05-21 19:36:37 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Запуск інтерфейсу користувача...
+2026-05-21 19:36:38 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 6 тарифів з бази даних.
+2026-05-21 19:47:07 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Запуск інтерфейсу користувача...
+2026-05-21 19:47:09 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 6 тарифів з бази даних.
+2026-05-21 19:47:35 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Виконання пошуку тарифів за фільтрами.
+2026-05-21 19:47:35 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Фільтрація завершена. Відображено 1 результатів.
+2026-05-21 19:47:42 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Виконання пошуку тарифів за фільтрами.
+2026-05-21 19:47:42 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Фільтрація завершена. Відображено 3 результатів.
+2026-05-21 19:47:44 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 6 тарифів з бази даних.
+2026-05-21 19:47:59 [JavaFX Application Thread] WARN  c.mobilecompany.gui.MainController - Видалення тарифу ID=676c8b3d-d693-40dd-bc35-8a31ff262a84
+2026-05-21 19:48:00 [JavaFX Application Thread] WARN  c.m.repository.TariffRepository - SQL: Тариф ID=676c8b3d-d693-40dd-bc35-8a31ff262a84 та його клієнти видалені.
+2026-05-21 19:48:00 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 5 тарифів з бази даних.
+2026-05-21 19:48:37 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Спроба додавання нового тарифу...
+2026-05-21 19:48:37 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Тариф С' успішно синхронізовано з базою даних.
+2026-05-21 19:48:37 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Новий тариф успішно додано: Тариф С
+2026-05-21 19:48:37 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 6 тарифів з бази даних.
+2026-05-21 19:48:54 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Спроба додавання нового тарифу...
+2026-05-21 19:49:30 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Спроба додавання нового тарифу...
+2026-05-21 19:49:31 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - SQL: Тариф 'ТАРИФ А' успішно синхронізовано з базою даних.
+2026-05-21 19:49:31 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Новий тариф успішно додано: ТАРИФ А
+2026-05-21 19:49:31 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 7 тарифів з бази даних.
+2026-05-21 20:13:53 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Запуск інтерфейсу користувача...
+2026-05-21 20:13:54 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 7 тарифів з бази даних.
+2026-05-21 20:14:09 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Спроба додавання нового тарифу...
+2026-05-21 20:14:09 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Тариф C' успішно синхронізовано з базою даних.
+2026-05-21 20:14:09 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Новий тариф успішно додано: Тариф C
+2026-05-21 20:14:09 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 8 тарифів з бази даних.
+2026-05-21 20:14:14 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Спроба додавання нового тарифу...
+2026-05-21 20:14:26 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Спроба додавання нового тарифу...
+2026-05-21 20:14:31 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Спроба додавання нового тарифу...
+2026-05-21 20:14:31 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - SQL: Тариф 'Тариф C' успішно синхронізовано з базою даних.
+2026-05-21 20:14:31 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Новий тариф успішно додано: Тариф C
+2026-05-21 20:14:31 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 9 тарифів з бази даних.
+2026-05-21 20:14:39 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Спроба додавання нового тарифу...
+2026-05-22 11:27:29 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Запуск інтерфейсу користувача...
+2026-05-22 11:27:30 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 9 тарифів з бази даних.
+2026-05-22 11:28:50 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Виконання пошуку тарифів за фільтрами.
+2026-05-22 11:28:50 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Фільтрація завершена. Відображено 7 результатів.
+2026-05-22 11:28:58 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 9 тарифів з бази даних.
+2026-05-22 11:29:09 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Виконання пошуку тарифів за фільтрами.
+2026-05-22 11:29:09 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Фільтрація завершена. Відображено 7 результатів.
+2026-05-22 11:29:13 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Виконання пошуку тарифів за фільтрами.
+2026-05-22 11:29:13 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Фільтрація завершена. Відображено 7 результатів.
+2026-05-22 11:29:20 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Спроба додавання нового тарифу...
+2026-05-22 11:29:44 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Спроба додавання нового тарифу...
+2026-05-22 11:29:53 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Спроба додавання нового тарифу...
+2026-05-22 11:29:53 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - SQL: Тариф '100' успішно синхронізовано з базою даних.
+2026-05-22 11:29:53 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Новий тариф успішно додано: 100
+2026-05-22 11:29:53 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 10 тарифів з бази даних.
+2026-05-22 11:31:47 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Запуск інтерфейсу користувача...
+2026-05-22 11:31:47 [JavaFX Application Thread] INFO  c.m.repository.TariffRepository - Завантажено 10 тарифів з бази даних.
+2026-05-22 11:32:56 [JavaFX Application Thread] INFO  c.mobilecompany.gui.MainController - Спроба додавання нового тарифу...

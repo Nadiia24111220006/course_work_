@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<HBox prefHeight="750.0" prefWidth="1200.0" stylesheets="@style.css" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mobilecompany.gui.MainController">
+    <VBox spacing="15" prefWidth="250" styleClass="sidebar">
+        <Label text="MOBILE COMPANY" style="-fx-text-fill: white; -fx-font-size: 20; -fx-font-weight: bold;"/>
+        <Separator opacity="0.3"/>
+
+        <Button text="Показати всі" onAction="#loadData" styleClass="button-menu" maxWidth="Infinity"/>
+
+        <Separator opacity="0.1"/>
+
+        <Label text="Пошук (Ціна):" style="-fx-text-fill: #bdc3c7; -fx-font-size: 12;"/>
+        <HBox spacing="5">
+            <TextField fx:id="minPriceField" promptText="Від" prefWidth="90"/>
+            <TextField fx:id="maxPriceField" promptText="До" prefWidth="90"/>
+        </HBox>
+
+        <Label text="Інтернет від (ГБ):" style="-fx-text-fill: #bdc3c7; -fx-font-size: 12;"/>
+        <TextField fx:id="minGbSearchField" promptText="Мін. ГБ" maxWidth="Infinity"/>
+
+        <Button text="Шукати" onAction="#onSearchClick" styleClass="button-menu" maxWidth="Infinity" style="-fx-background-color: #3498db;"/>
+
+        <Separator opacity="0.1"/>
+        <Button text="Видалити обране" onAction="#onDeleteClick" styleClass="button-menu" maxWidth="Infinity"/>
+
+        <Region VBox.vgrow="ALWAYS" />
+        <Label fx:id="clientCountLabel" text="Клієнтів: 0" style="-fx-text-fill: white;"/>
+    </VBox>
+
+    <VBox spacing="20" HBox.hgrow="ALWAYS" style="-fx-padding: 25; -fx-background-color: #f8f9fa;">
+        <Label text="Панель управління" style="-fx-font-size: 24; -fx-font-weight: bold;"/>
+        <HBox spacing="20" VBox.vgrow="ALWAYS">
+            <TableView fx:id="tariffTable" HBox.hgrow="ALWAYS">
+                <columns>
+                    <TableColumn fx:id="colType" text="Тип" prefWidth="90"/>
+                    <TableColumn fx:id="colName" text="Назва" prefWidth="130"/>
+                    <TableColumn fx:id="colPrice" text="Ціна" prefWidth="80"/>
+                    <TableColumn fx:id="colMinutes" text="Хв." prefWidth="60"/>
+                    <TableColumn fx:id="colInternet" text="ГБ" prefWidth="60"/>
+                    <TableColumn fx:id="colSms" text="SMS" prefWidth="60"/>
+                    <TableColumn fx:id="colClients" text="Клієнтів" prefWidth="80"/>
+                </columns>
+            </TableView>
+
+            <VBox spacing="10" prefWidth="300" style="-fx-background-color: white; -fx-padding: 20; -fx-background-radius: 10;">
+                <Label text="Керування тарифом" style="-fx-font-weight: bold; -fx-font-size: 16;"/>
+
+                <Label text="Тип тарифу:"/>
+                <ChoiceBox fx:id="typeChoiceBox" maxWidth="Infinity"/>
+                <VBox fx:id="extraFieldsBox" spacing="5" style="-fx-padding: 5 0;"/>
+
+                <Separator />
+                <Label text="Назва / Ціна:"/>
+                <TextField fx:id="newNameField" promptText="Назва"/>
+                <TextField fx:id="newPriceField" promptText="грн"/>
+
+                <Label text="Хв / ГБ / SMS:"/>
+                <HBox spacing="5">
+                    <TextField fx:id="newMinField" promptText="Хв" prefWidth="60"/>
+                    <TextField fx:id="newGbField" promptText="ГБ" prefWidth="60"/>
+                    <TextField fx:id="newSmsField" promptText="SMS" prefWidth="60"/>
+                </HBox>
+
+                <VBox spacing="8" style="-fx-padding: 10 0 0 0;">
+                    <Button text="Додати новий" onAction="#onAddTariff" maxWidth="Infinity" styleClass="action-button"/>
+                    <Button text="Зберегти зміни" onAction="#onEditTariff" maxWidth="Infinity" style="-fx-background-color: #f39c12; -fx-text-fill: white; -fx-font-weight: bold;"/>
+                </VBox>
+
+                <Separator style="-fx-padding: 10 0;"/>
+                <Label text="Клієнт (Ім'я / Тел / Email):"/>
+                <TextField fx:id="clientNameField" promptText="Ім'я клієнта"/>
+                <TextField fx:id="clientPhoneField" promptText="Номер телефону"/>
+                <TextField fx:id="clientEmailField" promptText="Email адреса"/> <!-- Додай fx:id ось сюди -->
+                <Button fx:id="addButton" text="Зареєструвати" onAction="#onAddClient" maxWidth="Infinity" style="-fx-background-color: #27ae60; -fx-text-fill: white; -fx-font-weight: bold;"/>
+            </VBox>
+        </HBox>
+    </VBox>
+</HBox>
